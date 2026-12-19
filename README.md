@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi there, I'm JacquelineMaple
 
-<!--
-**JacquelineMaple/JacquelineMaple** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Researcher who enjoys comics
 
-Here are some ideas to get you started:
+Game developer | Kotlin. Exploring compilers and runtimes. Native Ukrainian, fluent Lithuanian.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Beyond code:** Never far from calligraphy. Usually outside when the weather cooperates.
+
+**These days:** Exploring self-hosting; Building a tool that scratches my own itch; Learning TypeScript and Julia.
+
+**About me:** Researcher · Python & pandas.
+
+**Toolbox:** `Java & Kotlin` · `C#` · `Python & Flask` · `Rust & Linux` · `Ruby` · `PHP` · `Python & FastAPI`
+
+**Interests:** clean code and debugging
+
+**Languages:** Speaks German & Italian
